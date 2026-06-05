@@ -1,0 +1,17 @@
+Feature importance analysis revealed that operational performance metrics were the strongest predictors of manufacturing efficiency. Error Rate (%) was the most influential feature, followed by Production Speed and the engineered Error-to-Output Ratio. Together, these variables contributed over 90% of the predictive importance, highlighting the central role of production quality and throughput in determining manufacturing efficiency status.
+
+
+
+
+
+Key Explainability Findings
+
+1. Error Rate (%) is the strongest driver of efficiency classification.
+
+2. Production Speed significantly impacts operational efficiency.
+
+3. Error-to-Output Ratio provides a powerful combined indicator of production quality.
+
+4. Network Reliability contributes to efficiency degradation when latency and packet loss increase.
+
+5. Machine Health Score acts as an early warning signal for performance deterioration.
